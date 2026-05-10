@@ -13,7 +13,7 @@ socketUrl = "https://songs-heaven-server1.vercel.app";
 
 export { baseUrl, socketUrl };
 
-export const jioBaseUrl = "https://saavn.dev";
+export const jioBaseUrl = "https://saavn-api-mocha.vercel.app";
 
 const ENDPOINTS = {
   GOOGLESINGIN: `${baseUrl}/auth/google`,
